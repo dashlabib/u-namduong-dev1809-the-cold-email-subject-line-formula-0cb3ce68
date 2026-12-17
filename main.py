@@ -1,3 +1,5 @@
+"""Write a cold-email subject-line formula and example to /output/entry.txt."""
+
 from pathlib import Path
 
 ENTRY = (
